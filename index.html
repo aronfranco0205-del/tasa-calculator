@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Tasas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="converter">
+    <h1>Conversor de Tasas</h1>
+
+    <div class="field">
+      <label for="amount">Cantidad</label>
+      <input type="number" id="amount" value="1" min="0" step="any">
+    </div>
+
+    <div class="field">
+      <label for="from-currency">De</label>
+      <select id="from-currency">
+        <option value="USD">USD - Dólar</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="VES">VES - Bolívar</option>
+        <option value="COP">COP - Peso colombiano</option>
+        <option value="USDT">USDT - Tether</option>
+      </select>
+    </div>
+
+    <button id="swap-btn" title="Intercambiar">⇅</button>
+
+    <div class="field">
+      <label for="to-currency">A</label>
+      <select id="to-currency">
+        <option value="VES">VES - Bolívar</option>
+        <option value="USD">USD - Dólar</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="COP">COP - Peso colombiano</option>
+        <option value="USDT">USDT - Tether</option>
+      </select>
+    </div>
+
+    <button id="convert-btn">Convertir</button>
+
+    <div id="result" class="result" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
